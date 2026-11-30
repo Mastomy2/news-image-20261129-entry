@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Runner for the news-image-20261129 entry (Sunday 29 November 2026).
 
+v2: Spain results poster (PP 133, PSOE 115, VOX 52; right bloc 187
+past 176; Sanchez concedes), 37 dated stories from 29 countries.
+
 Reads the poster ``image.png`` shipped next to this file, checks it
 against the bounty gate (whole PNG, 1024x1024, at most 1 MiB), and
 writes it byte-for-byte to ``entry.png`` inside the output directory
